@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="360" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E9EDFF" />
+      <stop offset="50%" stop-color="#F7F8FF" />
+      <stop offset="100%" stop-color="#E9E3FA" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="80" y1="80" x2="280" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8999D5" />
+      <stop offset="100%" stop-color="#858AC8" />
+    </linearGradient>
+  </defs>
+  <rect width="360" height="360" rx="28" fill="url(#cardBg)" />
+  <!-- Subtle network nodes -->
+  <circle cx="64" cy="70" r="5" fill="#8999D5" fill-opacity="0.35" />
+  <circle cx="296" cy="84" r="6" fill="#858AC8" fill-opacity="0.35" />
+  <circle cx="72" cy="285" r="4" fill="#858AC8" fill-opacity="0.35" />
+  <circle cx="288" cy="276" r="5" fill="#8999D5" fill-opacity="0.35" />
+  <path d="M64 70L115 110M296 84L245 120M72 285L125 245M288 276L235 240" stroke="#8999D5" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="4 4" />
+  <!-- Outer geometric ring -->
+  <circle cx="180" cy="175" r="102" stroke="#DDE4FC" stroke-width="2" stroke-dasharray="8 6" />
+  <circle cx="180" cy="175" r="88" fill="#FFFFFF" stroke="#E5E8F4" stroke-width="2" />
+  <!-- Minimal silhouette -->
+  <circle cx="180" cy="150" r="30" fill="url(#accentGrad)" fill-opacity="0.85" />
+  <path d="M126 232C126 204.4 150.2 184 180 184C209.8 184 234 204.4 234 232" fill="url(#accentGrad)" fill-opacity="0.75" />
+  <!-- Label -->
+  <rect x="92" y="294" width="176" height="32" rx="16" fill="#FFFFFF" stroke="#E5E8F4" />
+  <text x="180" y="315" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#707B9A">
+    Profile Photo Placeholder
+  </text>
+</svg>
+

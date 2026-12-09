@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" fill="none">
+  <defs>
+    <linearGradient id="sihBg" x1="0" y1="0" x2="600" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E9EDFF" />
+      <stop offset="100%" stop-color="#E9E3FA" />
+    </linearGradient>
+    <linearGradient id="sihAccent" x1="220" y1="80" x2="380" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8999D5" />
+      <stop offset="100%" stop-color="#858AC8" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="340" rx="20" fill="url(#sihBg)" />
+  <!-- Subtle grid -->
+  <path d="M0 85H600M0 170H600M0 255H600M150 0V340M300 0V340M450 0V340" stroke="#8999D5" stroke-opacity="0.12" stroke-width="1" />
+  <!-- Care & technology emblem -->
+  <circle cx="300" cy="155" r="76" fill="#FFFFFF" fill-opacity="0.85" stroke="#E5E8F4" stroke-width="2" />
+  <path d="M300 118C287.5 118 278 127.5 278 139.5C278 158 300 175 300 175C300 175 322 158 322 139.5C322 127.5 312.5 118 300 118Z" fill="url(#sihAccent)" fill-opacity="0.85" />
+  <circle cx="300" cy="142" r="7" fill="#FFFFFF" />
+  <path d="M250 155H268M332 155H350" stroke="#858AC8" stroke-width="2.5" stroke-linecap="round" />
+  <rect x="175" y="254" width="250" height="36" rx="18" fill="#FFFFFF" stroke="#E5E8F4" />
+  <text x="300" y="277" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#303653">
+    SIH Theme: Dementia Care
+  </text>
+</svg>
+
