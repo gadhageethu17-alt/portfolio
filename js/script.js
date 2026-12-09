@@ -167,7 +167,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const resumeDownloadButtons = document.querySelectorAll('.js-resume-download');
   const localUploadInput = document.getElementById('resume-local-upload');
 
-  let resumeAvailable = false;
+  const resumeSection = document.getElementById('resume');
+  const isResumeConfigured = resumeSection?.dataset.resumeUploaded === 'true';
+  let resumeAvailable = isResumeConfigured;
 
   function displayResumePdf(srcUrl, statusMessage) {
     if (resumeFrame && resumePlaceholder) {
@@ -180,18 +182,9 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  // Check if the uploaded PDF exists when running over http/https
-  if (window.location.protocol.startsWith('http')) {
-    fetch(resumePath, { method: 'HEAD' })
-      .then((response) => {
-        if (response.ok) {
-          resumeAvailable = true;
-          displayResumePdf(resumePath, 'Resume PDF is ready for preview and download.');
-        }
-      })
-      .catch(() => {
-        resumeAvailable = false;
-      });
+  // Only embed/check the PDF when data-resume-uploaded="true" to avoid 404 console errors
+  if (isResumeConfigured) {
+    displayResumePdf(resumePath, 'Resume PDF is ready for preview and download.');
   }
 
   // Prevent broken 404 download when no PDF has been uploaded yet
